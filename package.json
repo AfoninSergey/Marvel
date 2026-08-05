@@ -2,6 +2,7 @@
   "name": "marvel",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://AfoninSergey.github.io/Marvel",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
@@ -35,5 +36,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "sass": "^1.102.0"
   }
 }
